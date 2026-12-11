@@ -1,0 +1,110 @@
+{
+  "about": "Home Assistant in Ludo's lab, summarised from its private configuration. What the smart home is made of — never who lives in it, where, or when.",
+  "platform": {
+    "hardware": "Home Assistant Green",
+    "os": "Home Assistant OS"
+  },
+  "integrations": [
+    "analytics",
+    "androidtv_remote",
+    "backup",
+    "cloud",
+    "elevenlabs",
+    "esphome",
+    "google_cloud",
+    "google_generative_ai_conversation",
+    "google_weather",
+    "hassio",
+    "hilo",
+    "homeassistant_green",
+    "marketplace",
+    "mcp",
+    "mcp_server",
+    "mqtt",
+    "nut",
+    "open_router",
+    "sun",
+    "switch_as_x",
+    "tplink",
+    "voip",
+    "zha"
+  ],
+  "integrations_from_yaml": [
+    "command_line",
+    "energy",
+    "history",
+    "input_select",
+    "input_text",
+    "my",
+    "rest_command",
+    "shell_command",
+    "template",
+    "tts",
+    "utility_meter"
+  ],
+  "entities_by_domain": {
+    "ai_task": 1,
+    "assist_satellite": 4,
+    "automation": 28,
+    "binary_sensor": 18,
+    "button": 29,
+    "camera": 1,
+    "climate": 7,
+    "conversation": 3,
+    "event": 4,
+    "input_boolean": 2,
+    "input_datetime": 1,
+    "input_select": 6,
+    "input_text": 2,
+    "light": 24,
+    "media_player": 3,
+    "number": 7,
+    "remote": 1,
+    "scene": 2,
+    "script": 13,
+    "select": 18,
+    "sensor": 172,
+    "siren": 1,
+    "stt": 4,
+    "switch": 60,
+    "timer_list": 1,
+    "tts": 4,
+    "update": 30,
+    "weather": 1
+  },
+  "areas": 14,
+  "automations": {
+    "count": 22,
+    "by_trigger": {
+      "blueprint": 2,
+      "conversation": 2,
+      "device": 6,
+      "event": 1,
+      "homeassistant": 2,
+      "numeric_state": 1,
+      "state": 5,
+      "sun": 2,
+      "template": 2,
+      "time": 3,
+      "time_pattern": 5
+    }
+  },
+  "scripts": 2,
+  "scenes": 2,
+  "voice": {
+    "pipelines": [
+      {
+        "stt": "google_cloud",
+        "conversation": "open_router",
+        "tts": "google_cloud",
+        "language": "fr"
+      }
+    ],
+    "satellites": 4,
+    "tts_voices": [
+      "fr-CA-Chirp3-HD-Zubenelgenubi"
+    ]
+  },
+  "dashboards": 3,
+  "hacs": []
+}
